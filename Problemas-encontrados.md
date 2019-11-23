@@ -1,1 +1,3 @@
-s
+## Pasar de Linux a Windows la interfaz
+
+C como tal no tiene ninguna diferencia entre Linux y Windows, pero al entrar a las librerias se encontro de que la libreria _GTK3_, la cual es escargada de la interfaz, se especializa a Linux y las librerias de los Sockets usada se basa en Windows, por lo cual se tenia que pasar la interfaz, la cual se estaba trabajando en Linux, a Windows para que los Sockets se pudieran acoplar. Despues de invertigar se encontro la respuesta en la pagina ([Building a CLion + GTK3 environment under Windows](http://programmersought.com/article/6861129089/)) la cual nos une CLion, en donde se estan trabajando los Sockets, a _GTK3_.
