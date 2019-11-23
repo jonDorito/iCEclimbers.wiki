@@ -1,1 +1,2 @@
-s
+## Salto imprevisto
+Si el usuario encuentra que no hay un bloque en el que se pueda parar, comienza a caer. Pero si encuentra un "hueco" mientras camina y en el proceso de caída salta, esta acción se va a generar cuando no podría.
