@@ -24,7 +24,7 @@ Se salta con el fin de destruir un bloque arriba o para subir de piso.
 
 Se puede atacar, para eliminar a los enemigos (Focas, Pajaros).
 
-A partir de tipo 9, se considera zona de bonus.
+A partir de piso 9, se considera zona de bonus.
 
 En la zona de bonus no hay enemigos, pero si hay frutas las cuales se pueden obtener para aumentar el puntaje.
 
