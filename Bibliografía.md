@@ -1,1 +1,6 @@
-s
+* [Socket Programming Multiple Clients](https://stackoverflow.com/questions/10131377/socket-programming-multiple-client-to-one-server)
+* [TCP Client in C Windows](https://www.youtube.com/watch?v=0Zr_0Jy8mWE&t=109s)
+* [TCP Server in C Windows](https://www.youtube.com/watch?v=WDn-htpBlnU&t=403s)
+* [GSON Github Page](https://github.com/google/gson)
+* [cJSON Github Page](https://github.com/DaveGamble/cJSON)
+* [Gnome GTK3+](https://developer.gnome.org/gtk3/stable/)
