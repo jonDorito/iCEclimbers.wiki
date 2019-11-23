@@ -37,4 +37,4 @@ En esta pantalla se puede ver el desglose de los puntajes por jugador.
 
 El boton de "Re-play" se encargara de generar una nueva pantalla de juego.
 
-El boton de salir va a terminar el programa.
+El boton de "Salir" va a terminar el programa.
